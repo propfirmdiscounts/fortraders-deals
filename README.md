@@ -1,26 +1,27 @@
 # For Traders Discount Code, Deals History & Dataset
 
-As of November 2026, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "20% Off for New Customers".
+As of November 2026, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "25% Off All Challenges".
 
 - Code: VGYCKXLTY9
 - Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-20
-- Trustpilot: [4.1/5 (1862 reviews)](https://www.trustpilot.com/review/fortraders.com)
+- Last deal published: 2026-11-23
+- Trustpilot: [4.1/5 (1875 reviews)](https://www.trustpilot.com/review/fortraders.com)
 - GitHub repository: [For Traders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fortraders-deals)
 - Activate: [Activate For Traders Discount Code](https://propfirmdiscount.com/go/fortraders)
 - Firm page: [For Traders Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fortraders/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [For Traders API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest For Traders deal: 20% Off for New Customers
+## Latest For Traders deal: 25% Off All Challenges
 
-- Published: 2026-11-20
-- Offer ends: Limited time
-- Offer: 20% off
-- Scope: Perps Challenges (New Customers Only)
+- Published: 2026-11-23
+- Offer ends: 2026-11-30
+- Offer: 25% off
+- Event: Black Friday
+- Scope: All Challenges, Fast 1-Step Forex, 24/7 Trading
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [For Traders Deal Page](https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/)
+- Deal page: [For Traders Deal Page](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/)
 
 ## For Traders Discount Code & Deals History FAQ
 
@@ -34,18 +35,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current For Traders deal?**
 
-**20% Off for New Customers** — published 2026-11-20. Offer ends: Limited time. The offer is 20% off.
+**25% Off All Challenges** — published 2026-11-23. Offer ends: 2026-11-30. The offer is 25% off.
 
 ---
 
 ## For Traders Deals History
 
-Total deals tracked: **58**
+Total deals tracked: **59**
 
-### 2026 (44 deals)
+### 2026 (45 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-23 | For Traders: 25% Off All Challenges | 25% off | 2026-11-30 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) |
 | 2026-11-20 | For Traders: 20% Off for New Customers | 20% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/) |
 | 2026-11-20 | For Traders: $6K Forex Fast for $9.99 | $9.99 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/) |
 | 2026-11-13 | For Traders: Perps Challenges: 15% Off | 15% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-perps-challenges-15-off/) |
