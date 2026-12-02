@@ -16,7 +16,7 @@ As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15
 ## Latest For Traders deal: 25% Off All Challenges
 
 - Published: 2026-11-23
-- Offer ends: 2026-11-30
+- Offer ends: 2026-11-30 (ended)
 - Offer: 25% off
 - Event: Black Friday
 - Scope: All Challenges, Fast 1-Step Forex, 24/7 Trading
@@ -35,7 +35,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current For Traders deal?**
 
-**25% Off All Challenges** — published 2026-11-23. Offer ends: 2026-11-30. The offer is 25% off.
+**25% Off All Challenges** — published 2026-11-23. Offer ends: 2026-11-30 (ended). The offer is 25% off.
 
 ---
 
@@ -47,11 +47,11 @@ Total deals tracked: **59**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-23 | For Traders: 25% Off All Challenges | 25% off | 2026-11-30 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) |
+| 2026-11-23 | For Traders: 25% Off All Challenges | 25% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) |
 | 2026-11-20 | For Traders: 20% Off for New Customers | 20% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/) |
 | 2026-11-20 | For Traders: $6K Forex Fast for $9.99 | $9.99 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/) |
 | 2026-11-13 | For Traders: Perps Challenges: 15% Off | 15% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-perps-challenges-15-off/) |
-| 2026-10-30 | For Traders: Halloween $6K Forex Fast challenge for only $9.99 | 79.6% off | Limited time | Halloween | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-6k-forex-fast-9-99/) |
+| 2026-10-30 | For Traders: Halloween $6K Forex Fast challenge for only $9.99 | 79.6% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-6k-forex-fast-9-99/) |
 | 2026-10-26 | For Traders: 25% Off Every Challenge This Halloween | 25% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-25-off-any-challenge/) |
 | 2026-10-15 | For Traders: $99 Entry Fee For $50K Futures Fast Pro Challenge | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-50-percent-off-50k-futures-pro/) |
 | 2026-10-15 | For Traders: 50% Off Instant Master Account Purchases | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-50-off-forex-instant-accounts/) |
