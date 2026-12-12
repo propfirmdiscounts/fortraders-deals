@@ -1,11 +1,11 @@
 # For Traders Discount Code, Deals History & Dataset
 
-As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "25% Off All Challenges".
+As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "Classic 2-Step Weekend Pricing".
 
 - Code: VGYCKXLTY9
 - Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-23
+- Last deal published: 2026-12-11
 - Trustpilot: [4.2/5 (1929 reviews)](https://www.trustpilot.com/review/fortraders.com)
 - GitHub repository: [For Traders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fortraders-deals)
 - Activate: [Activate For Traders Discount Code](https://propfirmdiscount.com/go/fortraders)
@@ -13,15 +13,15 @@ As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [For Traders API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest For Traders deal: 25% Off All Challenges
+## Latest For Traders deal: Classic 2-Step Weekend Pricing
 
-- Published: 2026-11-23
-- Offer ends: 2026-11-30 (ended)
-- Offer: 25% off
-- Event: Black Friday
-- Scope: All Challenges, Fast 1-Step Forex, 24/7 Trading
+- Published: 2026-12-11
+- Offer ends: 2026-12-13
+- Offer: 30% off
+- Event: Flash Sale
+- Scope: Classic 2-Step Challenges, $6K-$100K
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [For Traders Deal Page](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/)
+- Deal page: [For Traders Deal Page](https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/)
 
 ## For Traders Discount Code & Deals History FAQ
 
@@ -35,18 +35,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current For Traders deal?**
 
-**25% Off All Challenges** — published 2026-11-23. Offer ends: 2026-11-30 (ended). The offer is 25% off.
+**Classic 2-Step Weekend Pricing** — published 2026-12-11. Offer ends: 2026-12-13. The offer is 30% off.
 
 ---
 
 ## For Traders Deals History
 
-Total deals tracked: **59**
+Total deals tracked: **60**
 
-### 2026 (45 deals)
+### 2026 (46 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-11 | For Traders: Classic 2-Step Weekend Pricing | 30% off | 2026-12-13 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/) |
 | 2026-11-23 | For Traders: 25% Off All Challenges | 25% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) |
 | 2026-11-20 | For Traders: 20% Off for New Customers | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-perps-20-off-new-customers/) |
 | 2026-11-20 | For Traders: $6K Forex Fast for $9.99 | $9.99 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-6k-forex-fast-9-99/) |
