@@ -9,8 +9,8 @@ As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15
 - Code: VGYCKXLTY9
 - Discount: 15% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-18
-- Trustpilot: [4.2/5 (1904 reviews)](https://www.trustpilot.com/review/fortraders.com)
+- Last deal published: 2026-12-21
+- Trustpilot: [4.2/5 (1913 reviews)](https://www.trustpilot.com/review/fortraders.com)
 - GitHub repository: [For Traders Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fortraders-deals)
 - Activate: [Activate For Traders Discount Code](https://propfirmdiscount.com/go/fortraders)
 - Firm page: [For Traders Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fortraders/)
