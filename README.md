@@ -1,6 +1,6 @@
 # For Traders Discount Code, Deals History & Dataset
 
-As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "$6K Challenge Only $9.99 Christmas".
+As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Challenges 25% Off".
 
 > Choosing between evaluation and instant access is easier with this For Traders profile in hand: company information, contact details and trader reviews sit above regular challenge fees by market, account type and size. Classic, Fast, Instant, Instant Pro and Pay After Pass routes cover Forex/CFD and perpetuals, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate For Traders deals page.
 >
@@ -17,15 +17,15 @@ As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [For Traders API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest For Traders deal: $6K Challenge Only $9.99 Christmas
+## Latest For Traders deal: Christmas Challenges 25% Off
 
-- Published: 2026-12-18
+- Published: 2026-12-21
 - Offer ends: Limited time
-- Offer: Only $9.99
+- Offer: 25% off
 - Event: Christmas
-- Scope: $6K Forex Fast Challenge, Mt5 Only, One Step
+- Scope: Challenges, Forex, 24/7 Trading, Christmas, Pay After Pass Excluded, Instant Excluded
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [For Traders Deal Page](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/)
+- Deal page: [For Traders Deal Page](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/)
 
 ## For Traders Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current For Traders deal?**
 
-**$6K Challenge Only $9.99 Christmas** — published 2026-12-18. Offer ends: Limited time. The offer is Only $9.99.
+**Christmas Challenges 25% Off** — published 2026-12-21. Offer ends: Limited time. The offer is 25% off.
 
 ---
 
 ## For Traders Deals History
 
-Total deals tracked: **61**
+Total deals tracked: **62**
 
-### 2026 (47 deals)
+### 2026 (48 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-21 | For Traders: Christmas Challenges 25% Off | 25% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/) |
 | 2026-12-18 | For Traders: $6K Challenge Only $9.99 Christmas | Only $9.99 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/) |
 | 2026-12-11 | For Traders: Classic 2-Step Weekend Pricing | 30% off | 2026-12-13 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/) |
 | 2026-11-23 | For Traders: 25% Off All Challenges | 25% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) |
