@@ -45,13 +45,14 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 ## For Traders Deals History
 
-Total deals tracked: **62**
+Total deals tracked: **63**
 
-### 2026 (48 deals)
+### 2026 (49 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-21 | For Traders: Christmas Challenges 25% Off | 25% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/) |
+| 2026-12-21 | For Traders: FT Labs 001 Instant From $90 | From $90 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-ft-labs-001-no-rules-instant-90/) |
 | 2026-12-18 | For Traders: $6K Challenge Only $9.99 Christmas | Only $9.99 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/) |
 | 2026-12-11 | For Traders: Classic 2-Step Weekend Pricing | 30% off | 2026-12-13 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-classic-2-step-weekend/) |
 | 2026-11-23 | For Traders: 25% Off All Challenges | 25% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) |
