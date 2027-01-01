@@ -1,6 +1,6 @@
 # For Traders Discount Code, Deals History & Dataset
 
-As of December 2026, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Challenges 25% Off".
+As of January 2027, the verified For Traders discount code is VGYCKXLTY9 — 15% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Challenges 25% Off".
 
 > Choosing between evaluation and instant access is easier with this For Traders profile in hand: company information, contact details and trader reviews sit above regular challenge fees by market, account type and size. Classic, Fast, Instant, Instant Pro and Pay After Pass routes cover Forex/CFD and perpetuals, each with profit target, drawdown, consistency, profit split and payout rules beside the entry fee. Current deals and discount codes are listed on the separate For Traders deals page.
 >
